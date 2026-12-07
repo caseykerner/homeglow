@@ -3,7 +3,7 @@
 // twice a day; the app only ever reads the finished file, never the sports API.
 // Needs BALLDONTLIE_KEY in the environment (a repository secret).
 
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 
 const KEY = process.env.BALLDONTLIE_KEY;
 if (!KEY) { console.error("BALLDONTLIE_KEY is missing"); process.exit(1); }
@@ -80,6 +80,31 @@ async function getAll(path) {
   return all;
 }
 
+// College teams: every Division I school, named by school only ("Iowa College Football").
+// scripts/college-teams.json comes from the same list as the apps' CollegeTeams files.
+// API teams are matched on their full name ("Iowa Hawkeyes"), or on their school name
+// with the nickname taken off. Football counts only top-level (FBS) schools as app teams.
+const COLLEGE = JSON.parse(await readFile(new URL("./college-teams.json", import.meta.url), "utf8"));
+const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const byFull = new Map(COLLEGE.map((t) => [t.full, t]));
+const bySchool = new Map();
+for (const t of COLLEGE) for (const k of t.schools) if (!bySchool.has(k)) bySchool.set(k, t);
+const unmatched = new Set();
+
+function schoolOf(team) {
+  const full = team?.full_name ?? "";
+  const nick = team?.name ?? "";
+  return team?.college ?? (nick && full.endsWith(` ${nick}`) ? full.slice(0, -nick.length - 1) : full);
+}
+
+function collegeTeam(team, sport) {
+  if (!team) return null;
+  const t = byFull.get(norm(team.full_name)) ?? bySchool.get(norm(team.college)) ?? bySchool.get(norm(schoolOf(team)));
+  if (!t) { unmatched.add(`${sport}: ${team.full_name ?? team.name}`); return { name: schoolOf(team), mine: false }; }
+  const mine = sport === "College Basketball" || t.fbs;
+  return { name: mine ? `${t.name} ${sport}` : t.name, mine };
+}
+
 const leagues = [
   { sport: "Football", path: "/nfl/v1/games",
     teams: (g) => [g.home_team?.abbreviation, g.visitor_team?.abbreviation], map: NFL, by: "abbr",
@@ -93,6 +118,9 @@ const leagues = [
   { sport: "Hockey", path: "/nhl/v1/games",
     teams: (g) => [g.home_team?.full_name ?? g.home_team?.name, g.away_team?.full_name ?? g.away_team?.name ?? g.visitor_team?.full_name],
     map: NHL, by: "nickname", start: (g) => g.start_time_utc ?? g.date },
+  // College leagues need a paid BALLDONTLIE plan for games; without one they're skipped (401).
+  { sport: "College Football", path: "/ncaaf/v1/games", college: true, start: (g) => g.date },
+  { sport: "College Basketball", path: "/ncaab/v1/games", college: true, start: (g) => g.date },
 ];
 
 function lookup(league, key) {
@@ -108,6 +136,15 @@ for (const league of leagues) {
   try {
     const raw = await getAll(league.path);
     for (const g of raw) {
+      if (league.college) {
+        const home = collegeTeam(g.home_team, league.sport);
+        const away = collegeTeam(g.visitor_team ?? g.away_team, league.sport);
+        const t = new Date(league.start(g));
+        // Keep games with at least one app team; the other side may be any school.
+        if (!home || !away || (!home.mine && !away.mine) || isNaN(t)) continue;
+        games.push({ l: league.sport, t: t.toISOString(), h: home.name, a: away.name, p: !!g.postseason });
+        continue;
+      }
       const [home, away] = league.teams(g).map((k) => lookup(league, k));
       const start = league.start(g);
       if (!home || !away || !start) continue;
@@ -121,5 +158,9 @@ for (const league of leagues) {
   }
 }
 games.sort((x, y) => x.t.localeCompare(y.t));
-await writeFile("games.json", JSON.stringify({ updated: new Date().toISOString(), days: DAYS, games }));
+// "check" is for people, not the apps: what each league returned, and college teams the
+// list didn't recognize (add them to the college list if they're Division I).
+const check = { notes, unmatched: [...unmatched].sort().slice(0, 60) };
+await writeFile("games.json", JSON.stringify({ updated: new Date().toISOString(), days: DAYS, games, check }));
 console.log(`Wrote ${games.length} games. ${notes.join("; ")}. API calls: ${calls}`);
+if (unmatched.size) console.log(`College teams not in the list (${unmatched.size}): ${[...unmatched].sort().join(", ")}`);

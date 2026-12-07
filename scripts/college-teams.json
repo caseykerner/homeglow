@@ -1,0 +1,3177 @@
+[
+{
+"name": "Abilene Christian",
+"fbs": false,
+"full": "abilenechristianwildcats",
+"schools": [
+"abilchristian",
+"abilenechristian"
+]
+},
+{
+"name": "Air Force",
+"fbs": true,
+"full": "airforcefalcons",
+"schools": [
+"airforce"
+]
+},
+{
+"name": "Akron",
+"fbs": true,
+"full": "akronzips",
+"schools": [
+"akron"
+]
+},
+{
+"name": "Alabama",
+"fbs": true,
+"full": "alabamacrimsontide",
+"schools": [
+"alabama"
+]
+},
+{
+"name": "Alabama A&M",
+"fbs": false,
+"full": "alabamaambulldogs",
+"schools": [
+"alabamaam"
+]
+},
+{
+"name": "Alabama State",
+"fbs": false,
+"full": "alabamastatehornets",
+"schools": [
+"alabamast",
+"alabamastate"
+]
+},
+{
+"name": "Alcorn State",
+"fbs": false,
+"full": "alcornstatebraves",
+"schools": [
+"alcorn",
+"alcornst",
+"alcornstate"
+]
+},
+{
+"name": "American University",
+"fbs": false,
+"full": "americaneagles",
+"schools": [
+"american",
+"americanuniversity"
+]
+},
+{
+"name": "Appalachian State",
+"fbs": true,
+"full": "appalachianstatemountaineers",
+"schools": [
+"appalachianst",
+"appalachianstate",
+"appstate"
+]
+},
+{
+"name": "Arizona",
+"fbs": true,
+"full": "arizonawildcats",
+"schools": [
+"arizona"
+]
+},
+{
+"name": "Arizona State",
+"fbs": true,
+"full": "arizonastatesundevils",
+"schools": [
+"arizonast",
+"arizonastate"
+]
+},
+{
+"name": "Arkansas",
+"fbs": true,
+"full": "arkansasrazorbacks",
+"schools": [
+"arkansas"
+]
+},
+{
+"name": "Arkansas State",
+"fbs": true,
+"full": "arkansasstateredwolves",
+"schools": [
+"arkansasst",
+"arkansasstate"
+]
+},
+{
+"name": "Arkansas-Pine Bluff",
+"fbs": false,
+"full": "arkansaspinebluffgoldenlions",
+"schools": [
+"arkansaspinebluff",
+"arkpinebluff",
+"arpinebluff"
+]
+},
+{
+"name": "Army",
+"fbs": true,
+"full": "armyblackknights",
+"schools": [
+"army",
+"armywestpoint"
+]
+},
+{
+"name": "Auburn",
+"fbs": true,
+"full": "auburntigers",
+"schools": [
+"auburn"
+]
+},
+{
+"name": "Austin Peay",
+"fbs": false,
+"full": "austinpeaygovernors",
+"schools": [
+"austinpeay"
+]
+},
+{
+"name": "Ball State",
+"fbs": true,
+"full": "ballstatecardinals",
+"schools": [
+"ballst",
+"ballstate"
+]
+},
+{
+"name": "Baylor",
+"fbs": true,
+"full": "baylorbears",
+"schools": [
+"baylor"
+]
+},
+{
+"name": "Bellarmine",
+"fbs": false,
+"full": "bellarmineknights",
+"schools": [
+"bellarmine"
+]
+},
+{
+"name": "Belmont",
+"fbs": false,
+"full": "belmontbruins",
+"schools": [
+"belmont"
+]
+},
+{
+"name": "Bethune-Cookman",
+"fbs": false,
+"full": "bethunecookmanwildcats",
+"schools": [
+"bethunecookman"
+]
+},
+{
+"name": "Binghamton",
+"fbs": false,
+"full": "binghamtonbearcats",
+"schools": [
+"binghamton"
+]
+},
+{
+"name": "Boise State",
+"fbs": true,
+"full": "boisestatebroncos",
+"schools": [
+"boisest",
+"boisestate"
+]
+},
+{
+"name": "Boston College",
+"fbs": true,
+"full": "bostoncollegeeagles",
+"schools": [
+"bostoncollege"
+]
+},
+{
+"name": "Boston University",
+"fbs": false,
+"full": "bostonuniversityterriers",
+"schools": [
+"bostonu",
+"bostonuniversity"
+]
+},
+{
+"name": "Bowling Green",
+"fbs": true,
+"full": "bowlinggreenfalcons",
+"schools": [
+"bowlinggreen",
+"bowlinggreenstate"
+]
+},
+{
+"name": "Bradley",
+"fbs": false,
+"full": "bradleybraves",
+"schools": [
+"bradley"
+]
+},
+{
+"name": "Brown",
+"fbs": false,
+"full": "brownbears",
+"schools": [
+"brown"
+]
+},
+{
+"name": "Bryant",
+"fbs": false,
+"full": "bryantbulldogs",
+"schools": [
+"bryant",
+"bryantuniversity"
+]
+},
+{
+"name": "Bucknell",
+"fbs": false,
+"full": "bucknellbison",
+"schools": [
+"bucknell"
+]
+},
+{
+"name": "Buffalo",
+"fbs": true,
+"full": "buffalobulls",
+"schools": [
+"buffalo"
+]
+},
+{
+"name": "Butler",
+"fbs": false,
+"full": "butlerbulldogs",
+"schools": [
+"butler"
+]
+},
+{
+"name": "BYU",
+"fbs": true,
+"full": "byucougars",
+"schools": [
+"brighamyoung",
+"byu"
+]
+},
+{
+"name": "Cal Baptist",
+"fbs": false,
+"full": "californiabaptistlancers",
+"schools": [
+"calbaptist",
+"californiabaptist"
+]
+},
+{
+"name": "Cal Poly",
+"fbs": false,
+"full": "calpolymustangs",
+"schools": [
+"calpoly"
+]
+},
+{
+"name": "Cal State Bakersfield",
+"fbs": false,
+"full": "csubakersfieldroadrunners",
+"schools": [
+"calstatebakersfield",
+"calstbakersfield",
+"csubakersfield"
+]
+},
+{
+"name": "Cal State Fullerton",
+"fbs": false,
+"full": "csufullertontitans",
+"schools": [
+"calstatefullerton",
+"calstfullerton",
+"csufullerton"
+]
+},
+{
+"name": "Cal State Northridge",
+"fbs": false,
+"full": "csunorthridgematadors",
+"schools": [
+"calstatenorthridge",
+"calstnorthridge",
+"csun",
+"csunorthridge"
+]
+},
+{
+"name": "California",
+"fbs": true,
+"full": "californiagoldenbears",
+"schools": [
+"cal",
+"california",
+"universityofcalifornia"
+]
+},
+{
+"name": "Campbell",
+"fbs": false,
+"full": "campbellfightingcamels",
+"schools": [
+"campbell"
+]
+},
+{
+"name": "Canisius",
+"fbs": false,
+"full": "canisiusgoldengriffins",
+"schools": [
+"canisius"
+]
+},
+{
+"name": "Central Arkansas",
+"fbs": false,
+"full": "centralarkansasbears",
+"schools": [
+"centarkansas",
+"centralark",
+"centralarkansas"
+]
+},
+{
+"name": "Central Connecticut",
+"fbs": false,
+"full": "centralconnecticutbluedevils",
+"schools": [
+"centconnst",
+"centralconnecticut",
+"centralconnecticutstate",
+"centralconnst"
+]
+},
+{
+"name": "Central Michigan",
+"fbs": true,
+"full": "centralmichiganchippewas",
+"schools": [
+"centmichigan",
+"centralmich",
+"centralmichigan"
+]
+},
+{
+"name": "Charleston",
+"fbs": false,
+"full": "charlestoncougars",
+"schools": [
+"charleston",
+"collegeofcharleston",
+"colofcharleston"
+]
+},
+{
+"name": "Charleston Southern",
+"fbs": false,
+"full": "charlestonsouthernbuccaneers",
+"schools": [
+"charlestonso",
+"charlestonsouthern"
+]
+},
+{
+"name": "Charlotte",
+"fbs": true,
+"full": "charlotte49ers",
+"schools": [
+"charlotte"
+]
+},
+{
+"name": "Chattanooga",
+"fbs": false,
+"full": "chattanoogamocs",
+"schools": [
+"chattanooga"
+]
+},
+{
+"name": "Chicago State",
+"fbs": false,
+"full": "chicagostatecougars",
+"schools": [
+"chicagost",
+"chicagostate"
+]
+},
+{
+"name": "Cincinnati",
+"fbs": true,
+"full": "cincinnatibearcats",
+"schools": [
+"cincinnati"
+]
+},
+{
+"name": "Clemson",
+"fbs": true,
+"full": "clemsontigers",
+"schools": [
+"clemson"
+]
+},
+{
+"name": "Cleveland State",
+"fbs": false,
+"full": "clevelandstatevikings",
+"schools": [
+"clevelandst",
+"clevelandstate"
+]
+},
+{
+"name": "Coastal Carolina",
+"fbs": true,
+"full": "coastalcarolinachanticleers",
+"schools": [
+"ccarolina",
+"coastalcarolina"
+]
+},
+{
+"name": "Colgate",
+"fbs": false,
+"full": "colgateraiders",
+"schools": [
+"colgate"
+]
+},
+{
+"name": "Colorado",
+"fbs": true,
+"full": "coloradobuffaloes",
+"schools": [
+"colorado"
+]
+},
+{
+"name": "Colorado State",
+"fbs": true,
+"full": "coloradostaterams",
+"schools": [
+"coloradost",
+"coloradostate"
+]
+},
+{
+"name": "Columbia",
+"fbs": false,
+"full": "columbialions",
+"schools": [
+"columbia"
+]
+},
+{
+"name": "Coppin State",
+"fbs": false,
+"full": "coppinstateeagles",
+"schools": [
+"coppinst",
+"coppinstate"
+]
+},
+{
+"name": "Cornell",
+"fbs": false,
+"full": "cornellbigred",
+"schools": [
+"cornell"
+]
+},
+{
+"name": "Creighton",
+"fbs": false,
+"full": "creightonbluejays",
+"schools": [
+"creighton"
+]
+},
+{
+"name": "Dartmouth",
+"fbs": false,
+"full": "dartmouthbiggreen",
+"schools": [
+"dartmouth"
+]
+},
+{
+"name": "Davidson",
+"fbs": false,
+"full": "davidsonwildcats",
+"schools": [
+"davidson"
+]
+},
+{
+"name": "Dayton",
+"fbs": false,
+"full": "daytonflyers",
+"schools": [
+"dayton"
+]
+},
+{
+"name": "Delaware",
+"fbs": true,
+"full": "delawarebluehens",
+"schools": [
+"delaware"
+]
+},
+{
+"name": "Delaware State",
+"fbs": false,
+"full": "delawarestatehornets",
+"schools": [
+"delawarest",
+"delawarestate"
+]
+},
+{
+"name": "Denver",
+"fbs": false,
+"full": "denverpioneers",
+"schools": [
+"denver"
+]
+},
+{
+"name": "DePaul",
+"fbs": false,
+"full": "depaulbluedemons",
+"schools": [
+"depaul"
+]
+},
+{
+"name": "Detroit Mercy",
+"fbs": false,
+"full": "detroitmercytitans",
+"schools": [
+"detroit",
+"detroitmercy"
+]
+},
+{
+"name": "Drake",
+"fbs": false,
+"full": "drakebulldogs",
+"schools": [
+"drake"
+]
+},
+{
+"name": "Drexel",
+"fbs": false,
+"full": "drexeldragons",
+"schools": [
+"drexel"
+]
+},
+{
+"name": "Duke",
+"fbs": true,
+"full": "dukebluedevils",
+"schools": [
+"duke"
+]
+},
+{
+"name": "Duquesne",
+"fbs": false,
+"full": "duquesnedukes",
+"schools": [
+"duquesne"
+]
+},
+{
+"name": "East Carolina",
+"fbs": true,
+"full": "eastcarolinapirates",
+"schools": [
+"eastcarolina",
+"ecu"
+]
+},
+{
+"name": "East Tennessee State",
+"fbs": false,
+"full": "easttennesseestatebuccaneers",
+"schools": [
+"easttennesseest",
+"easttennesseestate",
+"etsu"
+]
+},
+{
+"name": "East Texas A&M",
+"fbs": false,
+"full": "easttexasamlions",
+"schools": [
+"easttexasam"
+]
+},
+{
+"name": "Eastern Illinois",
+"fbs": false,
+"full": "easternillinoispanthers",
+"schools": [
+"easternill",
+"easternillinois",
+"eillinois"
+]
+},
+{
+"name": "Eastern Kentucky",
+"fbs": false,
+"full": "easternkentuckycolonels",
+"schools": [
+"easternkentucky",
+"easternky",
+"ekentucky"
+]
+},
+{
+"name": "Eastern Michigan",
+"fbs": true,
+"full": "easternmichiganeagles",
+"schools": [
+"easternmich",
+"easternmichigan",
+"emichigan"
+]
+},
+{
+"name": "Eastern Washington",
+"fbs": false,
+"full": "easternwashingtoneagles",
+"schools": [
+"easternwash",
+"easternwashington",
+"ewashington"
+]
+},
+{
+"name": "Elon",
+"fbs": false,
+"full": "elonphoenix",
+"schools": [
+"elon"
+]
+},
+{
+"name": "Evansville",
+"fbs": false,
+"full": "evansvillepurpleaces",
+"schools": [
+"evansville"
+]
+},
+{
+"name": "Fairfield",
+"fbs": false,
+"full": "fairfieldstags",
+"schools": [
+"fairfield"
+]
+},
+{
+"name": "Fairleigh Dickinson",
+"fbs": false,
+"full": "fairleighdickinsonknights",
+"schools": [
+"fairdickinson",
+"fairleighdickinson",
+"fdu"
+]
+},
+{
+"name": "FIU",
+"fbs": true,
+"full": "floridainternationalpanthers",
+"schools": [
+"fiu",
+"floridainternational"
+]
+},
+{
+"name": "Florida",
+"fbs": true,
+"full": "floridagators",
+"schools": [
+"florida"
+]
+},
+{
+"name": "Florida A&M",
+"fbs": false,
+"full": "floridaamrattlers",
+"schools": [
+"floridaam"
+]
+},
+{
+"name": "Florida Atlantic",
+"fbs": true,
+"full": "floridaatlanticowls",
+"schools": [
+"fau",
+"flaatlantic",
+"floridaatlantic"
+]
+},
+{
+"name": "Florida Gulf Coast",
+"fbs": false,
+"full": "floridagulfcoasteagles",
+"schools": [
+"fgcu",
+"floridagulfcoast"
+]
+},
+{
+"name": "Florida State",
+"fbs": true,
+"full": "floridastateseminoles",
+"schools": [
+"floridast",
+"floridastate"
+]
+},
+{
+"name": "Fordham",
+"fbs": false,
+"full": "fordhamrams",
+"schools": [
+"fordham"
+]
+},
+{
+"name": "Fresno State",
+"fbs": true,
+"full": "fresnostatebulldogs",
+"schools": [
+"fresnost",
+"fresnostate"
+]
+},
+{
+"name": "Furman",
+"fbs": false,
+"full": "furmanpaladins",
+"schools": [
+"furman"
+]
+},
+{
+"name": "Gardner-Webb",
+"fbs": false,
+"full": "gardnerwebbbulldogs",
+"schools": [
+"gardnerwebb"
+]
+},
+{
+"name": "George Mason",
+"fbs": false,
+"full": "georgemasonpatriots",
+"schools": [
+"georgemason"
+]
+},
+{
+"name": "George Washington",
+"fbs": false,
+"full": "georgewashingtoncolonials",
+"schools": [
+"georgewashington",
+"gwashington"
+]
+},
+{
+"name": "Georgetown",
+"fbs": false,
+"full": "georgetownhoyas",
+"schools": [
+"georgetown"
+]
+},
+{
+"name": "Georgia",
+"fbs": true,
+"full": "georgiabulldogs",
+"schools": [
+"georgia"
+]
+},
+{
+"name": "Georgia Southern",
+"fbs": true,
+"full": "georgiasoutherneagles",
+"schools": [
+"gasouthern",
+"georgiasouthern"
+]
+},
+{
+"name": "Georgia State",
+"fbs": true,
+"full": "georgiastatepanthers",
+"schools": [
+"georgiast",
+"georgiastate"
+]
+},
+{
+"name": "Georgia Tech",
+"fbs": true,
+"full": "georgiatechyellowjackets",
+"schools": [
+"georgiatech"
+]
+},
+{
+"name": "Gonzaga",
+"fbs": false,
+"full": "gonzagabulldogs",
+"schools": [
+"gonzaga"
+]
+},
+{
+"name": "Grambling State",
+"fbs": false,
+"full": "gramblingtigers",
+"schools": [
+"grambling",
+"gramblingst",
+"gramblingstate"
+]
+},
+{
+"name": "Grand Canyon",
+"fbs": false,
+"full": "grandcanyonantelopes",
+"schools": [
+"grandcanyon"
+]
+},
+{
+"name": "Green Bay",
+"fbs": false,
+"full": "greenbayphoenix",
+"schools": [
+"greenbay",
+"wisconsingreenbay"
+]
+},
+{
+"name": "Hampton",
+"fbs": false,
+"full": "hamptonpirates",
+"schools": [
+"hampton"
+]
+},
+{
+"name": "Harvard",
+"fbs": false,
+"full": "harvardcrimson",
+"schools": [
+"harvard"
+]
+},
+{
+"name": "Hawaii",
+"fbs": true,
+"full": "hawaiirainbowwarriors",
+"schools": [
+"hawaii"
+]
+},
+{
+"name": "High Point",
+"fbs": false,
+"full": "highpointpanthers",
+"schools": [
+"highpoint"
+]
+},
+{
+"name": "Hofstra",
+"fbs": false,
+"full": "hofstrapride",
+"schools": [
+"hofstra"
+]
+},
+{
+"name": "Holy Cross",
+"fbs": false,
+"full": "holycrosscrusaders",
+"schools": [
+"holycross"
+]
+},
+{
+"name": "Houston",
+"fbs": true,
+"full": "houstoncougars",
+"schools": [
+"houston"
+]
+},
+{
+"name": "Houston Christian",
+"fbs": false,
+"full": "houstonchristianhuskies",
+"schools": [
+"houstonbaptist",
+"houstonchristian"
+]
+},
+{
+"name": "Howard",
+"fbs": false,
+"full": "howardbison",
+"schools": [
+"howard"
+]
+},
+{
+"name": "Idaho",
+"fbs": false,
+"full": "idahovandals",
+"schools": [
+"idaho"
+]
+},
+{
+"name": "Idaho State",
+"fbs": false,
+"full": "idahostatebengals",
+"schools": [
+"idahost",
+"idahostate"
+]
+},
+{
+"name": "Illinois",
+"fbs": true,
+"full": "illinoisfightingillini",
+"schools": [
+"illinois"
+]
+},
+{
+"name": "Illinois State",
+"fbs": false,
+"full": "illinoisstateredbirds",
+"schools": [
+"illinoisst",
+"illinoisstate"
+]
+},
+{
+"name": "Incarnate Word",
+"fbs": false,
+"full": "incarnatewordcardinals",
+"schools": [
+"incarnateword",
+"uiw"
+]
+},
+{
+"name": "Indiana",
+"fbs": true,
+"full": "indianahoosiers",
+"schools": [
+"indiana"
+]
+},
+{
+"name": "Indiana State",
+"fbs": false,
+"full": "indianastatesycamores",
+"schools": [
+"indianast",
+"indianastate"
+]
+},
+{
+"name": "Iona",
+"fbs": false,
+"full": "ionagaels",
+"schools": [
+"iona"
+]
+},
+{
+"name": "Iowa",
+"fbs": true,
+"full": "iowahawkeyes",
+"schools": [
+"iowa"
+]
+},
+{
+"name": "Iowa State",
+"fbs": true,
+"full": "iowastatecyclones",
+"schools": [
+"iowast",
+"iowastate"
+]
+},
+{
+"name": "IU Indy",
+"fbs": false,
+"full": "iuindianapolisjaguars",
+"schools": [
+"iuindy"
+]
+},
+{
+"name": "Jackson State",
+"fbs": false,
+"full": "jacksonstatetigers",
+"schools": [
+"jacksonst",
+"jacksonstate"
+]
+},
+{
+"name": "Jacksonville",
+"fbs": false,
+"full": "jacksonvilledolphins",
+"schools": [
+"jacksonville"
+]
+},
+{
+"name": "Jacksonville State",
+"fbs": true,
+"full": "jacksonvillestategamecocks",
+"schools": [
+"jacksonvillest",
+"jacksonvillestate"
+]
+},
+{
+"name": "James Madison",
+"fbs": true,
+"full": "jamesmadisondukes",
+"schools": [
+"jamesmadison",
+"jmu"
+]
+},
+{
+"name": "Kansas",
+"fbs": true,
+"full": "kansasjayhawks",
+"schools": [
+"kansas"
+]
+},
+{
+"name": "Kansas City",
+"fbs": false,
+"full": "umkansascityroos",
+"schools": [
+"kansascity",
+"missourikansascity",
+"umkc"
+]
+},
+{
+"name": "Kansas State",
+"fbs": true,
+"full": "kansasstatewildcats",
+"schools": [
+"kansasst",
+"kansasstate"
+]
+},
+{
+"name": "Kennesaw State",
+"fbs": true,
+"full": "kennesawstateowls",
+"schools": [
+"kennesawst",
+"kennesawstate"
+]
+},
+{
+"name": "Kent State",
+"fbs": true,
+"full": "kentstategoldenflashes",
+"schools": [
+"kentst",
+"kentstate"
+]
+},
+{
+"name": "Kentucky",
+"fbs": true,
+"full": "kentuckywildcats",
+"schools": [
+"kentucky"
+]
+},
+{
+"name": "La Salle",
+"fbs": false,
+"full": "lasalleexplorers",
+"schools": [
+"lasalle"
+]
+},
+{
+"name": "Lafayette",
+"fbs": false,
+"full": "lafayetteleopards",
+"schools": [
+"lafayette"
+]
+},
+{
+"name": "Lamar",
+"fbs": false,
+"full": "lamarcardinals",
+"schools": [
+"lamar",
+"lamaruniversity"
+]
+},
+{
+"name": "Le Moyne",
+"fbs": false,
+"full": "lemoynedolphins",
+"schools": [
+"lemoyne"
+]
+},
+{
+"name": "Lehigh",
+"fbs": false,
+"full": "lehighmountainhawks",
+"schools": [
+"lehigh"
+]
+},
+{
+"name": "Liberty",
+"fbs": true,
+"full": "libertyflames",
+"schools": [
+"liberty"
+]
+},
+{
+"name": "Lindenwood",
+"fbs": false,
+"full": "lindenwoodlions",
+"schools": [
+"lindenwood"
+]
+},
+{
+"name": "Lipscomb",
+"fbs": false,
+"full": "lipscombbisons",
+"schools": [
+"lipscomb"
+]
+},
+{
+"name": "Little Rock",
+"fbs": false,
+"full": "littlerocktrojans",
+"schools": [
+"arkansaslittlerock",
+"littlerock"
+]
+},
+{
+"name": "LIU",
+"fbs": false,
+"full": "longislanduniversitysharks",
+"schools": [
+"liu",
+"longisland",
+"longislanduniversity"
+]
+},
+{
+"name": "Long Beach State",
+"fbs": false,
+"full": "longbeachstatebeach",
+"schools": [
+"calstatelongbeach",
+"longbeachst",
+"longbeachstate"
+]
+},
+{
+"name": "Longwood",
+"fbs": false,
+"full": "longwoodlancers",
+"schools": [
+"longwood"
+]
+},
+{
+"name": "Louisiana",
+"fbs": true,
+"full": "louisianaragincajuns",
+"schools": [
+"louisiana",
+"louisianalafayette"
+]
+},
+{
+"name": "Louisiana Tech",
+"fbs": true,
+"full": "louisianatechbulldogs",
+"schools": [
+"latech",
+"louisianatech"
+]
+},
+{
+"name": "Louisville",
+"fbs": true,
+"full": "louisvillecardinals",
+"schools": [
+"louisville"
+]
+},
+{
+"name": "Loyola Chicago",
+"fbs": false,
+"full": "loyolachicagoramblers",
+"schools": [
+"loyolachicago",
+"loyolail"
+]
+},
+{
+"name": "Loyola Maryland",
+"fbs": false,
+"full": "loyolamdgreyhounds",
+"schools": [
+"loyolamaryland",
+"loyolamd"
+]
+},
+{
+"name": "Loyola Marymount",
+"fbs": false,
+"full": "loyolamarymountlions",
+"schools": [
+"lmuca",
+"loyolamary",
+"loyolamarymount"
+]
+},
+{
+"name": "LSU",
+"fbs": true,
+"full": "lsutigers",
+"schools": [
+"louisianastate",
+"lsu"
+]
+},
+{
+"name": "Maine",
+"fbs": false,
+"full": "maineblackbears",
+"schools": [
+"maine"
+]
+},
+{
+"name": "Manhattan",
+"fbs": false,
+"full": "manhattanjaspers",
+"schools": [
+"manhattan"
+]
+},
+{
+"name": "Marist",
+"fbs": false,
+"full": "maristredfoxes",
+"schools": [
+"marist"
+]
+},
+{
+"name": "Marquette",
+"fbs": false,
+"full": "marquettegoldeneagles",
+"schools": [
+"marquette"
+]
+},
+{
+"name": "Marshall",
+"fbs": true,
+"full": "marshallthunderingherd",
+"schools": [
+"marshall"
+]
+},
+{
+"name": "Maryland",
+"fbs": true,
+"full": "marylandterrapins",
+"schools": [
+"maryland"
+]
+},
+{
+"name": "Maryland Eastern Shore",
+"fbs": false,
+"full": "marylandeasternshorehawks",
+"schools": [
+"marylandeasternshore",
+"mdeshore",
+"umes"
+]
+},
+{
+"name": "McNeese State",
+"fbs": false,
+"full": "mcneesecowboys",
+"schools": [
+"mcneese",
+"mcneesest",
+"mcneesestate"
+]
+},
+{
+"name": "Memphis",
+"fbs": true,
+"full": "memphistigers",
+"schools": [
+"memphis"
+]
+},
+{
+"name": "Mercer",
+"fbs": false,
+"full": "mercerbears",
+"schools": [
+"mercer"
+]
+},
+{
+"name": "Mercyhurst",
+"fbs": false,
+"full": "mercyhurstlakers",
+"schools": [
+"mercyhurst"
+]
+},
+{
+"name": "Merrimack",
+"fbs": false,
+"full": "merrimackwarriors",
+"schools": [
+"merrimack"
+]
+},
+{
+"name": "Miami",
+"fbs": true,
+"full": "miamihurricanes",
+"schools": [
+"miami",
+"miamifl"
+]
+},
+{
+"name": "Miami (OH)",
+"fbs": true,
+"full": "miamiohredhawks",
+"schools": [
+"miamioh"
+]
+},
+{
+"name": "Michigan",
+"fbs": true,
+"full": "michiganwolverines",
+"schools": [
+"michigan"
+]
+},
+{
+"name": "Michigan State",
+"fbs": true,
+"full": "michiganstatespartans",
+"schools": [
+"michiganst",
+"michiganstate"
+]
+},
+{
+"name": "Middle Tennessee",
+"fbs": true,
+"full": "middletennesseeblueraiders",
+"schools": [
+"middletenn",
+"middletennessee",
+"middletennesseestate",
+"midtennessee"
+]
+},
+{
+"name": "Milwaukee",
+"fbs": false,
+"full": "milwaukeepanthers",
+"schools": [
+"milwaukee",
+"wisconsinmilwaukee"
+]
+},
+{
+"name": "Minnesota",
+"fbs": true,
+"full": "minnesotagoldengophers",
+"schools": [
+"minnesota"
+]
+},
+{
+"name": "Mississippi State",
+"fbs": true,
+"full": "mississippistatebulldogs",
+"schools": [
+"mississippist",
+"mississippistate",
+"missst"
+]
+},
+{
+"name": "Mississippi Valley State",
+"fbs": false,
+"full": "mississippivalleystatedeltadevils",
+"schools": [
+"mississippival",
+"mississippivalleyst",
+"mississippivalleystate",
+"missvalleyst"
+]
+},
+{
+"name": "Missouri",
+"fbs": true,
+"full": "missouritigers",
+"schools": [
+"missouri"
+]
+},
+{
+"name": "Missouri State",
+"fbs": true,
+"full": "missouristatebears",
+"schools": [
+"missourist",
+"missouristate"
+]
+},
+{
+"name": "Monmouth",
+"fbs": false,
+"full": "monmouthhawks",
+"schools": [
+"monmouth"
+]
+},
+{
+"name": "Montana",
+"fbs": false,
+"full": "montanagrizzlies",
+"schools": [
+"montana"
+]
+},
+{
+"name": "Montana State",
+"fbs": false,
+"full": "montanastatebobcats",
+"schools": [
+"montanast",
+"montanastate"
+]
+},
+{
+"name": "Morehead State",
+"fbs": false,
+"full": "moreheadstateeagles",
+"schools": [
+"moreheadst",
+"moreheadstate"
+]
+},
+{
+"name": "Morgan State",
+"fbs": false,
+"full": "morganstbears",
+"schools": [
+"morganst",
+"morganstate"
+]
+},
+{
+"name": "Mount St. Mary's",
+"fbs": false,
+"full": "mountstmarysmountaineers",
+"schools": [
+"mountsaintmarys",
+"mountstmarys",
+"mtstmarys"
+]
+},
+{
+"name": "Murray State",
+"fbs": false,
+"full": "murraystateracers",
+"schools": [
+"murrayst",
+"murraystate"
+]
+},
+{
+"name": "Navy",
+"fbs": true,
+"full": "navymidshipmen",
+"schools": [
+"navy"
+]
+},
+{
+"name": "NC State",
+"fbs": true,
+"full": "ncstatewolfpack",
+"schools": [
+"ncstate",
+"northcarolinastate"
+]
+},
+{
+"name": "Nebraska",
+"fbs": true,
+"full": "nebraskacornhuskers",
+"schools": [
+"nebraska"
+]
+},
+{
+"name": "Nevada",
+"fbs": true,
+"full": "nevadawolfpack",
+"schools": [
+"nevada"
+]
+},
+{
+"name": "New Hampshire",
+"fbs": false,
+"full": "newhampshirewildcats",
+"schools": [
+"newhampshire",
+"unh"
+]
+},
+{
+"name": "New Haven",
+"fbs": false,
+"full": "newhavenchargers",
+"schools": [
+"newhaven"
+]
+},
+{
+"name": "New Mexico",
+"fbs": true,
+"full": "newmexicolobos",
+"schools": [
+"newmexico"
+]
+},
+{
+"name": "New Mexico State",
+"fbs": true,
+"full": "newmexicostateaggies",
+"schools": [
+"newmexicost",
+"newmexicostate"
+]
+},
+{
+"name": "New Orleans",
+"fbs": false,
+"full": "neworleansprivateers",
+"schools": [
+"neworleans"
+]
+},
+{
+"name": "Niagara",
+"fbs": false,
+"full": "niagarapurpleeagles",
+"schools": [
+"niagara"
+]
+},
+{
+"name": "Nicholls State",
+"fbs": false,
+"full": "nichollscolonels",
+"schools": [
+"nicholls",
+"nichollsst",
+"nichollsstate"
+]
+},
+{
+"name": "NJIT",
+"fbs": false,
+"full": "njithighlanders",
+"schools": [
+"newjerseytech",
+"njit"
+]
+},
+{
+"name": "Norfolk State",
+"fbs": false,
+"full": "norfolkstatespartans",
+"schools": [
+"norfolkst",
+"norfolkstate"
+]
+},
+{
+"name": "North Alabama",
+"fbs": false,
+"full": "northalabamalions",
+"schools": [
+"northala",
+"northalabama"
+]
+},
+{
+"name": "North Carolina",
+"fbs": true,
+"full": "northcarolinatarheels",
+"schools": [
+"northcarolina",
+"unc"
+]
+},
+{
+"name": "North Carolina A&T",
+"fbs": false,
+"full": "northcarolinaataggies",
+"schools": [
+"ncat",
+"northcarolinaat"
+]
+},
+{
+"name": "North Carolina Central",
+"fbs": false,
+"full": "northcarolinacentraleagles",
+"schools": [
+"nccentral",
+"northcarolinacentral"
+]
+},
+{
+"name": "North Dakota",
+"fbs": false,
+"full": "northdakotafightinghawks",
+"schools": [
+"northdakota"
+]
+},
+{
+"name": "North Dakota State",
+"fbs": true,
+"full": "northdakotastatebison",
+"schools": [
+"northdakotast",
+"northdakotastate"
+]
+},
+{
+"name": "North Florida",
+"fbs": false,
+"full": "northfloridaospreys",
+"schools": [
+"northflorida"
+]
+},
+{
+"name": "North Texas",
+"fbs": true,
+"full": "northtexasmeangreen",
+"schools": [
+"northtexas"
+]
+},
+{
+"name": "Northeastern",
+"fbs": false,
+"full": "northeasternhuskies",
+"schools": [
+"northeastern"
+]
+},
+{
+"name": "Northern Arizona",
+"fbs": false,
+"full": "northernarizonalumberjacks",
+"schools": [
+"narizona",
+"northernariz",
+"northernarizona"
+]
+},
+{
+"name": "Northern Colorado",
+"fbs": false,
+"full": "northerncoloradobears",
+"schools": [
+"ncolorado",
+"northerncolo",
+"northerncolorado"
+]
+},
+{
+"name": "Northern Illinois",
+"fbs": true,
+"full": "northernillinoishuskies",
+"schools": [
+"nillinois",
+"niu",
+"northernillinois"
+]
+},
+{
+"name": "Northern Iowa",
+"fbs": false,
+"full": "northerniowapanthers",
+"schools": [
+"northerniowa",
+"uni"
+]
+},
+{
+"name": "Northern Kentucky",
+"fbs": false,
+"full": "northernkentuckynorse",
+"schools": [
+"nkentucky",
+"northernkentucky",
+"northernky"
+]
+},
+{
+"name": "Northwestern",
+"fbs": true,
+"full": "northwesternwildcats",
+"schools": [
+"northwestern"
+]
+},
+{
+"name": "Northwestern State",
+"fbs": false,
+"full": "northwesternstatedemons",
+"schools": [
+"northwesternst",
+"northwesternstate"
+]
+},
+{
+"name": "Notre Dame",
+"fbs": true,
+"full": "notredamefightingirish",
+"schools": [
+"notredame"
+]
+},
+{
+"name": "Oakland",
+"fbs": false,
+"full": "oaklandgoldengrizzlies",
+"schools": [
+"oakland"
+]
+},
+{
+"name": "Ohio",
+"fbs": true,
+"full": "ohiobobcats",
+"schools": [
+"ohio"
+]
+},
+{
+"name": "Ohio State",
+"fbs": true,
+"full": "ohiostatebuckeyes",
+"schools": [
+"ohiost",
+"ohiostate"
+]
+},
+{
+"name": "Oklahoma",
+"fbs": true,
+"full": "oklahomasooners",
+"schools": [
+"oklahoma"
+]
+},
+{
+"name": "Oklahoma State",
+"fbs": true,
+"full": "oklahomastatecowboys",
+"schools": [
+"oklahomast",
+"oklahomastate"
+]
+},
+{
+"name": "Old Dominion",
+"fbs": true,
+"full": "olddominionmonarchs",
+"schools": [
+"olddominion"
+]
+},
+{
+"name": "Ole Miss",
+"fbs": true,
+"full": "olemissrebels",
+"schools": [
+"mississippi",
+"olemiss"
+]
+},
+{
+"name": "Omaha",
+"fbs": false,
+"full": "omahamavericks",
+"schools": [
+"nebraskaomaha",
+"omaha"
+]
+},
+{
+"name": "Oral Roberts",
+"fbs": false,
+"full": "oralrobertsgoldeneagles",
+"schools": [
+"oralroberts"
+]
+},
+{
+"name": "Oregon",
+"fbs": true,
+"full": "oregonducks",
+"schools": [
+"oregon"
+]
+},
+{
+"name": "Oregon State",
+"fbs": true,
+"full": "oregonstatebeavers",
+"schools": [
+"oregonst",
+"oregonstate"
+]
+},
+{
+"name": "Pacific",
+"fbs": false,
+"full": "pacifictigers",
+"schools": [
+"pacific"
+]
+},
+{
+"name": "Penn",
+"fbs": false,
+"full": "pennsylvaniaquakers",
+"schools": [
+"penn",
+"pennsylvania"
+]
+},
+{
+"name": "Penn State",
+"fbs": true,
+"full": "pennstatenittanylions",
+"schools": [
+"pennst",
+"pennstate"
+]
+},
+{
+"name": "Pepperdine",
+"fbs": false,
+"full": "pepperdinewaves",
+"schools": [
+"pepperdine"
+]
+},
+{
+"name": "Pitt",
+"fbs": true,
+"full": "pittsburghpanthers",
+"schools": [
+"pitt",
+"pittsburgh"
+]
+},
+{
+"name": "Portland",
+"fbs": false,
+"full": "portlandpilots",
+"schools": [
+"portland"
+]
+},
+{
+"name": "Portland State",
+"fbs": false,
+"full": "portlandstatevikings",
+"schools": [
+"portlandst",
+"portlandstate"
+]
+},
+{
+"name": "Prairie View A&M",
+"fbs": false,
+"full": "prairieviewampanthers",
+"schools": [
+"prairieview",
+"prairieviewam",
+"pvam"
+]
+},
+{
+"name": "Presbyterian",
+"fbs": false,
+"full": "presbyterianbluehose",
+"schools": [
+"presbyterian",
+"presbyteriancollege"
+]
+},
+{
+"name": "Princeton",
+"fbs": false,
+"full": "princetontigers",
+"schools": [
+"princeton"
+]
+},
+{
+"name": "Providence",
+"fbs": false,
+"full": "providencefriars",
+"schools": [
+"providence"
+]
+},
+{
+"name": "Purdue",
+"fbs": true,
+"full": "purdueboilermakers",
+"schools": [
+"purdue"
+]
+},
+{
+"name": "Purdue Fort Wayne",
+"fbs": false,
+"full": "purduefortwaynemastodons",
+"schools": [
+"fortwayne",
+"ipfw",
+"purduefortwayne"
+]
+},
+{
+"name": "Queens",
+"fbs": false,
+"full": "queensuniversityroyals",
+"schools": [
+"queens",
+"queensnc",
+"queensuniversity"
+]
+},
+{
+"name": "Quinnipiac",
+"fbs": false,
+"full": "quinnipiacbobcats",
+"schools": [
+"quinnipiac"
+]
+},
+{
+"name": "Radford",
+"fbs": false,
+"full": "radfordhighlanders",
+"schools": [
+"radford"
+]
+},
+{
+"name": "Rhode Island",
+"fbs": false,
+"full": "rhodeislandrams",
+"schools": [
+"rhodeisland",
+"uri"
+]
+},
+{
+"name": "Rice",
+"fbs": true,
+"full": "riceowls",
+"schools": [
+"rice"
+]
+},
+{
+"name": "Richmond",
+"fbs": false,
+"full": "richmondspiders",
+"schools": [
+"richmond"
+]
+},
+{
+"name": "Rider",
+"fbs": false,
+"full": "riderbroncs",
+"schools": [
+"rider"
+]
+},
+{
+"name": "Robert Morris",
+"fbs": false,
+"full": "robertmorriscolonials",
+"schools": [
+"robertmorris"
+]
+},
+{
+"name": "Rutgers",
+"fbs": true,
+"full": "rutgersscarletknights",
+"schools": [
+"rutgers"
+]
+},
+{
+"name": "Sacramento State",
+"fbs": true,
+"full": "sacramentostatehornets",
+"schools": [
+"sacramentost",
+"sacramentostate"
+]
+},
+{
+"name": "Sacred Heart",
+"fbs": false,
+"full": "sacredheartpioneers",
+"schools": [
+"sacredheart"
+]
+},
+{
+"name": "Saint Francis",
+"fbs": false,
+"full": "saintfrancisredflash",
+"schools": [
+"saintfrancis",
+"saintfrancispa"
+]
+},
+{
+"name": "Saint Joseph's",
+"fbs": false,
+"full": "saintjosephshawks",
+"schools": [
+"saintjoes",
+"saintjosephs"
+]
+},
+{
+"name": "Saint Louis",
+"fbs": false,
+"full": "saintlouisbillikens",
+"schools": [
+"saintlouis"
+]
+},
+{
+"name": "Saint Mary's",
+"fbs": false,
+"full": "saintmarysgaels",
+"schools": [
+"saintmarys",
+"saintmarysca",
+"saintmaryscollege",
+"stmarys"
+]
+},
+{
+"name": "Saint Peter's",
+"fbs": false,
+"full": "saintpeterspeacocks",
+"schools": [
+"saintpeters",
+"stpeters"
+]
+},
+{
+"name": "Sam Houston",
+"fbs": true,
+"full": "samhoustonstatebearkats",
+"schools": [
+"samhouston",
+"samhoustonst",
+"samhoustonstate"
+]
+},
+{
+"name": "Samford",
+"fbs": false,
+"full": "samfordbulldogs",
+"schools": [
+"samford"
+]
+},
+{
+"name": "San Diego",
+"fbs": false,
+"full": "sandiegotoreros",
+"schools": [
+"sandiego"
+]
+},
+{
+"name": "San Diego State",
+"fbs": true,
+"full": "sandiegostateaztecs",
+"schools": [
+"sandiegost",
+"sandiegostate"
+]
+},
+{
+"name": "San Francisco",
+"fbs": false,
+"full": "sanfranciscodons",
+"schools": [
+"sanfrancisco"
+]
+},
+{
+"name": "San Jose State",
+"fbs": true,
+"full": "sanjosestspartans",
+"schools": [
+"sanjosest",
+"sanjosestate"
+]
+},
+{
+"name": "Santa Clara",
+"fbs": false,
+"full": "santaclarabroncos",
+"schools": [
+"santaclara"
+]
+},
+{
+"name": "Seattle U",
+"fbs": false,
+"full": "seattleuredhawks",
+"schools": [
+"seattle",
+"seattleu",
+"seattleuniversity"
+]
+},
+{
+"name": "Seton Hall",
+"fbs": false,
+"full": "setonhallpirates",
+"schools": [
+"setonhall"
+]
+},
+{
+"name": "Siena",
+"fbs": false,
+"full": "sienasaints",
+"schools": [
+"siena"
+]
+},
+{
+"name": "SIU Edwardsville",
+"fbs": false,
+"full": "siuedwardsvillecougars",
+"schools": [
+"siue",
+"siuedwardsville",
+"southernillinoisedwardsville"
+]
+},
+{
+"name": "SMU",
+"fbs": true,
+"full": "smumustangs",
+"schools": [
+"smu",
+"southernmethodist"
+]
+},
+{
+"name": "South Alabama",
+"fbs": true,
+"full": "southalabamajaguars",
+"schools": [
+"southalabama"
+]
+},
+{
+"name": "South Carolina",
+"fbs": true,
+"full": "southcarolinagamecocks",
+"schools": [
+"southcarolina"
+]
+},
+{
+"name": "South Carolina State",
+"fbs": false,
+"full": "southcarolinastatebulldogs",
+"schools": [
+"scarolinast",
+"southcarolinast",
+"southcarolinastate"
+]
+},
+{
+"name": "South Carolina Upstate",
+"fbs": false,
+"full": "southcarolinaupstatespartans",
+"schools": [
+"southcarolinaupstate",
+"uscupstate"
+]
+},
+{
+"name": "South Dakota",
+"fbs": false,
+"full": "southdakotacoyotes",
+"schools": [
+"southdakota"
+]
+},
+{
+"name": "South Dakota State",
+"fbs": false,
+"full": "southdakotastatejackrabbits",
+"schools": [
+"southdakotast",
+"southdakotastate"
+]
+},
+{
+"name": "South Florida",
+"fbs": true,
+"full": "southfloridabulls",
+"schools": [
+"southfla",
+"southflorida",
+"usf"
+]
+},
+{
+"name": "Southeast Missouri State",
+"fbs": false,
+"full": "southeastmissouristateredhawks",
+"schools": [
+"semissourist",
+"southeastmissourist",
+"southeastmissouristate",
+"southeastmost"
+]
+},
+{
+"name": "Southeastern Louisiana",
+"fbs": false,
+"full": "selouisianalions",
+"schools": [
+"selouisiana",
+"southeasternla",
+"southeasternlouisiana"
+]
+},
+{
+"name": "Southern Illinois",
+"fbs": false,
+"full": "southernillinoissalukis",
+"schools": [
+"sillinois",
+"southernill",
+"southernillinois"
+]
+},
+{
+"name": "Southern Indiana",
+"fbs": false,
+"full": "southernindianascreamingeagles",
+"schools": [
+"southernind",
+"southernindiana"
+]
+},
+{
+"name": "Southern Miss",
+"fbs": true,
+"full": "southernmissgoldeneagles",
+"schools": [
+"southernmiss",
+"southernmississippi"
+]
+},
+{
+"name": "Southern University",
+"fbs": false,
+"full": "southernjaguars",
+"schools": [
+"southern",
+"southernu",
+"southernuniversity"
+]
+},
+{
+"name": "Southern Utah",
+"fbs": false,
+"full": "southernutahthunderbirds",
+"schools": [
+"southernutah"
+]
+},
+{
+"name": "St. Bonaventure",
+"fbs": false,
+"full": "stbonaventurebonnies",
+"schools": [
+"saintbonaventure",
+"stbonaventure"
+]
+},
+{
+"name": "St. John's",
+"fbs": false,
+"full": "stjohnsredstorm",
+"schools": [
+"saintjohns",
+"stjohns",
+"stjohnsny"
+]
+},
+{
+"name": "St. Thomas",
+"fbs": false,
+"full": "stthomasminnesotatommies",
+"schools": [
+"stthomas",
+"stthomasminnesota",
+"stthomasmn"
+]
+},
+{
+"name": "Stanford",
+"fbs": true,
+"full": "stanfordcardinal",
+"schools": [
+"stanford"
+]
+},
+{
+"name": "Stephen F. Austin",
+"fbs": false,
+"full": "stephenfaustinlumberjacks",
+"schools": [
+"sfa",
+"sfaustin",
+"stephenfaustin"
+]
+},
+{
+"name": "Stetson",
+"fbs": false,
+"full": "stetsonhatters",
+"schools": [
+"stetson"
+]
+},
+{
+"name": "Stonehill",
+"fbs": false,
+"full": "stonehillskyhawks",
+"schools": [
+"stonehill"
+]
+},
+{
+"name": "Stony Brook",
+"fbs": false,
+"full": "stonybrookseawolves",
+"schools": [
+"stonybrook"
+]
+},
+{
+"name": "Syracuse",
+"fbs": true,
+"full": "syracuseorange",
+"schools": [
+"syracuse"
+]
+},
+{
+"name": "Tarleton State",
+"fbs": false,
+"full": "tarletontexans",
+"schools": [
+"tarleton",
+"tarletonst",
+"tarletonstate"
+]
+},
+{
+"name": "TCU",
+"fbs": true,
+"full": "tcuhornedfrogs",
+"schools": [
+"tcu",
+"texaschristian"
+]
+},
+{
+"name": "Temple",
+"fbs": true,
+"full": "templeowls",
+"schools": [
+"temple"
+]
+},
+{
+"name": "Tennessee",
+"fbs": true,
+"full": "tennesseevolunteers",
+"schools": [
+"tennessee"
+]
+},
+{
+"name": "Tennessee State",
+"fbs": false,
+"full": "tennesseestatetigers",
+"schools": [
+"tennesseest",
+"tennesseestate"
+]
+},
+{
+"name": "Tennessee Tech",
+"fbs": false,
+"full": "tennesseetechgoldeneagles",
+"schools": [
+"tennesseetech",
+"tenntech"
+]
+},
+{
+"name": "Texas",
+"fbs": true,
+"full": "texaslonghorns",
+"schools": [
+"texas"
+]
+},
+{
+"name": "Texas A&M",
+"fbs": true,
+"full": "texasamaggies",
+"schools": [
+"texasam"
+]
+},
+{
+"name": "Texas A&M-Corpus Christi",
+"fbs": false,
+"full": "texasamccislanders",
+"schools": [
+"amcorpuschristi",
+"texasamcc",
+"texasamcorpuschris",
+"texasamcorpuschristi"
+]
+},
+{
+"name": "Texas Southern",
+"fbs": false,
+"full": "texassoutherntigers",
+"schools": [
+"texassouthern"
+]
+},
+{
+"name": "Texas State",
+"fbs": true,
+"full": "texasstatebobcats",
+"schools": [
+"texasst",
+"texasstate"
+]
+},
+{
+"name": "Texas Tech",
+"fbs": true,
+"full": "texastechredraiders",
+"schools": [
+"texastech"
+]
+},
+{
+"name": "The Citadel",
+"fbs": false,
+"full": "thecitadelbulldogs",
+"schools": [
+"citadel",
+"thecitadel"
+]
+},
+{
+"name": "Toledo",
+"fbs": true,
+"full": "toledorockets",
+"schools": [
+"toledo"
+]
+},
+{
+"name": "Towson",
+"fbs": false,
+"full": "towsontigers",
+"schools": [
+"towson"
+]
+},
+{
+"name": "Troy",
+"fbs": true,
+"full": "troytrojans",
+"schools": [
+"troy"
+]
+},
+{
+"name": "Tulane",
+"fbs": true,
+"full": "tulanegreenwave",
+"schools": [
+"tulane"
+]
+},
+{
+"name": "Tulsa",
+"fbs": true,
+"full": "tulsagoldenhurricane",
+"schools": [
+"tulsa"
+]
+},
+{
+"name": "UAB",
+"fbs": true,
+"full": "uabblazers",
+"schools": [
+"alabamabirmingham",
+"uab"
+]
+},
+{
+"name": "UAlbany",
+"fbs": false,
+"full": "albanygreatdanes",
+"schools": [
+"albany",
+"albanyny",
+"ualbany"
+]
+},
+{
+"name": "UC Davis",
+"fbs": false,
+"full": "ucdavisaggies",
+"schools": [
+"ucdavis"
+]
+},
+{
+"name": "UC Irvine",
+"fbs": false,
+"full": "ucirvineanteaters",
+"schools": [
+"ucirvine"
+]
+},
+{
+"name": "UC Riverside",
+"fbs": false,
+"full": "ucriversidehighlanders",
+"schools": [
+"ucriverside"
+]
+},
+{
+"name": "UC San Diego",
+"fbs": false,
+"full": "ucsandiegotritons",
+"schools": [
+"ucsandiego"
+]
+},
+{
+"name": "UC Santa Barbara",
+"fbs": false,
+"full": "ucsantabarbaragauchos",
+"schools": [
+"ucsantabarbara",
+"ucsb"
+]
+},
+{
+"name": "UCF",
+"fbs": true,
+"full": "ucfknights",
+"schools": [
+"centralflorida",
+"ucf"
+]
+},
+{
+"name": "UCLA",
+"fbs": true,
+"full": "uclabruins",
+"schools": [
+"ucla"
+]
+},
+{
+"name": "UConn",
+"fbs": true,
+"full": "uconnhuskies",
+"schools": [
+"connecticut",
+"uconn"
+]
+},
+{
+"name": "UIC",
+"fbs": false,
+"full": "uicflames",
+"schools": [
+"illinoischicago",
+"uic"
+]
+},
+{
+"name": "ULM",
+"fbs": true,
+"full": "ulmonroewarhawks",
+"schools": [
+"louisianamonroe",
+"ulm",
+"ulmonroe"
+]
+},
+{
+"name": "UMass",
+"fbs": true,
+"full": "umassminutemen",
+"schools": [
+"massachusetts",
+"umass"
+]
+},
+{
+"name": "UMass Lowell",
+"fbs": false,
+"full": "umasslowellriverhawks",
+"schools": [
+"massachusettslowell",
+"umasslowell"
+]
+},
+{
+"name": "UMBC",
+"fbs": false,
+"full": "umbcretrievers",
+"schools": [
+"marylandbaltimorecounty",
+"umbc"
+]
+},
+{
+"name": "UNC Asheville",
+"fbs": false,
+"full": "uncashevillebulldogs",
+"schools": [
+"northcarolinaasheville",
+"uncasheville"
+]
+},
+{
+"name": "UNC Greensboro",
+"fbs": false,
+"full": "uncgreensborospartans",
+"schools": [
+"northcarolinagreensboro",
+"uncg",
+"uncgreensboro"
+]
+},
+{
+"name": "UNC Wilmington",
+"fbs": false,
+"full": "uncwilmingtonseahawks",
+"schools": [
+"northcarolinawilmington",
+"uncw",
+"uncwilmington"
+]
+},
+{
+"name": "UNLV",
+"fbs": true,
+"full": "unlvrebels",
+"schools": [
+"nevadalasvegas",
+"unlv"
+]
+},
+{
+"name": "USC",
+"fbs": true,
+"full": "usctrojans",
+"schools": [
+"southerncalifornia",
+"usc"
+]
+},
+{
+"name": "UT Martin",
+"fbs": false,
+"full": "utmartinskyhawks",
+"schools": [
+"tennesseemartin",
+"utmartin"
+]
+},
+{
+"name": "UTA",
+"fbs": false,
+"full": "utarlingtonmavericks",
+"schools": [
+"texasarlington",
+"uta",
+"utarlington"
+]
+},
+{
+"name": "Utah",
+"fbs": true,
+"full": "utahutes",
+"schools": [
+"utah"
+]
+},
+{
+"name": "Utah State",
+"fbs": true,
+"full": "utahstateaggies",
+"schools": [
+"utahst",
+"utahstate"
+]
+},
+{
+"name": "Utah Tech",
+"fbs": false,
+"full": "utahtechtrailblazers",
+"schools": [
+"dixiest",
+"utahtech"
+]
+},
+{
+"name": "Utah Valley",
+"fbs": false,
+"full": "utahvalleywolverines",
+"schools": [
+"utahvalley"
+]
+},
+{
+"name": "UTEP",
+"fbs": true,
+"full": "utepminers",
+"schools": [
+"texaselpaso",
+"utep"
+]
+},
+{
+"name": "UTRGV",
+"fbs": false,
+"full": "utriograndevalleyvaqueros",
+"schools": [
+"texasriograndevalley",
+"utrgv",
+"utriogrande",
+"utriograndevalley",
+"utsa"
+]
+},
+{
+"name": "UTSA",
+"fbs": true,
+"full": "utsaroadrunners",
+"schools": [
+"texassanantonio",
+"utsa"
+]
+},
+{
+"name": "Valparaiso",
+"fbs": false,
+"full": "valparaiso",
+"schools": [
+"valparaiso"
+]
+},
+{
+"name": "Vanderbilt",
+"fbs": true,
+"full": "vanderbiltcommodores",
+"schools": [
+"vanderbilt"
+]
+},
+{
+"name": "VCU",
+"fbs": false,
+"full": "vcurams",
+"schools": [
+"vcu",
+"virginiacommonwealth"
+]
+},
+{
+"name": "Vermont",
+"fbs": false,
+"full": "vermontcatamounts",
+"schools": [
+"vermont"
+]
+},
+{
+"name": "Villanova",
+"fbs": false,
+"full": "villanovawildcats",
+"schools": [
+"villanova"
+]
+},
+{
+"name": "Virginia",
+"fbs": true,
+"full": "virginiacavaliers",
+"schools": [
+"uva",
+"virginia"
+]
+},
+{
+"name": "Virginia Tech",
+"fbs": true,
+"full": "virginiatechhokies",
+"schools": [
+"virginiatech"
+]
+},
+{
+"name": "VMI",
+"fbs": false,
+"full": "vmikeydets",
+"schools": [
+"virginiamilitaryinstitute",
+"vmi"
+]
+},
+{
+"name": "Wagner",
+"fbs": false,
+"full": "wagnerseahawks",
+"schools": [
+"wagner"
+]
+},
+{
+"name": "Wake Forest",
+"fbs": true,
+"full": "wakeforestdemondeacons",
+"schools": [
+"wakeforest"
+]
+},
+{
+"name": "Washington",
+"fbs": true,
+"full": "washingtonhuskies",
+"schools": [
+"washington"
+]
+},
+{
+"name": "Washington State",
+"fbs": true,
+"full": "washingtonstatecougars",
+"schools": [
+"washingtonst",
+"washingtonstate"
+]
+},
+{
+"name": "Weber State",
+"fbs": false,
+"full": "weberstatewildcats",
+"schools": [
+"weberst",
+"weberstate"
+]
+},
+{
+"name": "West Georgia",
+"fbs": false,
+"full": "westgeorgiawolves",
+"schools": [
+"westga",
+"westgeorgia"
+]
+},
+{
+"name": "West Virginia",
+"fbs": true,
+"full": "westvirginiamountaineers",
+"schools": [
+"westvirginia"
+]
+},
+{
+"name": "Western Carolina",
+"fbs": false,
+"full": "westerncarolinacatamounts",
+"schools": [
+"wcarolina",
+"westerncaro",
+"westerncarolina"
+]
+},
+{
+"name": "Western Illinois",
+"fbs": false,
+"full": "westernillinoisleathernecks",
+"schools": [
+"westernill",
+"westernillinois",
+"willinois"
+]
+},
+{
+"name": "Western Kentucky",
+"fbs": true,
+"full": "westernkentuckyhilltoppers",
+"schools": [
+"westernkentucky",
+"westernky",
+"wkentucky"
+]
+},
+{
+"name": "Western Michigan",
+"fbs": true,
+"full": "westernmichiganbroncos",
+"schools": [
+"westernmich",
+"westernmichigan",
+"wmichigan"
+]
+},
+{
+"name": "Wichita State",
+"fbs": false,
+"full": "wichitastateshockers",
+"schools": [
+"wichitast",
+"wichitastate"
+]
+},
+{
+"name": "William & Mary",
+"fbs": false,
+"full": "williammarytribe",
+"schools": [
+"williammary"
+]
+},
+{
+"name": "Winthrop",
+"fbs": false,
+"full": "winthropeagles",
+"schools": [
+"winthrop"
+]
+},
+{
+"name": "Wisconsin",
+"fbs": true,
+"full": "wisconsinbadgers",
+"schools": [
+"wisconsin"
+]
+},
+{
+"name": "Wofford",
+"fbs": false,
+"full": "woffordterriers",
+"schools": [
+"wofford"
+]
+},
+{
+"name": "Wright State",
+"fbs": false,
+"full": "wrightstateraiders",
+"schools": [
+"wrightst",
+"wrightstate"
+]
+},
+{
+"name": "Wyoming",
+"fbs": true,
+"full": "wyomingcowboys",
+"schools": [
+"wyoming"
+]
+},
+{
+"name": "Xavier",
+"fbs": false,
+"full": "xaviermusketeers",
+"schools": [
+"xavier"
+]
+},
+{
+"name": "Yale",
+"fbs": false,
+"full": "yalebulldogs",
+"schools": [
+"yale"
+]
+},
+{
+"name": "Youngstown State",
+"fbs": false,
+"full": "youngstownstatepenguins",
+"schools": [
+"youngstownst",
+"youngstownstate"
+]
+}
+]
