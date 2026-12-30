@@ -1,0 +1,12 @@
+{
+  "messages": [
+    {
+      "id": "dev-test-1",
+      "title": "HomeGlow test",
+      "body": "If you can read this, critical alerts work.",
+      "from": "2026-12-30T05:38:46Z",
+      "until": "2027-01-06T05:38:46Z",
+      "critical": true
+    }
+  ]
+}
